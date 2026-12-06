@@ -9,13 +9,32 @@ Computer Science Engineering student at Chandigarh University (AI/ML specializat
 
 ## 🛠 Tech Stack
 
-**Languages:** ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-
-**AI / ML:** ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
-**Backend & Frontend:** ![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Tools & Cloud:** ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/-Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+<table>
+  <tr>
+    <td align="center"><img src="https://cdn.simpleicons.org/python/3776AB" width="40" height="40" alt="Python"/><br/><sub><b>Python</b></sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/pytorch/EE4C2C" width="40" height="40" alt="PyTorch"/><br/><sub><b>PyTorch</b></sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/tensorflow/FF6F00" width="40" height="40" alt="TensorFlow"/><br/><sub><b>TensorFlow</b></sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="40" height="40" alt="Hugging Face"/><br/><sub><b>Hugging Face</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.simpleicons.org/fastapi/009688" width="40" height="40" alt="FastAPI"/><br/><sub><b>FastAPI</b></sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/django/44B78B" width="40" height="40" alt="Django"/><br/><sub><b>Django</b></sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/nextdotjs/FFFFFF" width="40" height="40" alt="Next.js"/><br/><sub><b>Next.js</b></sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/typescript/3178C6" width="40" height="40" alt="TypeScript"/><br/><sub><b>TypeScript</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.simpleicons.org/numpy/4DABCF" width="40" height="40" alt="NumPy"/><br/><sub><b>NumPy</b></sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/pandas/FFFFFF" width="40" height="40" alt="Pandas"/><br/><sub><b>Pandas</b></sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/postgresql/4169E1" width="40" height="40" alt="PostgreSQL"/><br/><sub><b>PostgreSQL</b></sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/redis/FF4438" width="40" height="40" alt="Redis"/><br/><sub><b>Redis</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.simpleicons.org/docker/2496ED" width="40" height="40" alt="Docker"/><br/><sub><b>Docker</b></sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="40" height="40" alt="Kubernetes"/><br/><sub><b>Kubernetes</b></sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/git/F05032" width="40" height="40" alt="Git"/><br/><sub><b>Git</b></sub></td>
+    <td align="center"><img src="https://cdn.simpleicons.org/googlecloud/4285F4" width="40" height="40" alt="Google Cloud"/><br/><sub><b>Google Cloud</b></sub></td>
+  </tr>
+</table>
 
 ## 🚀 Featured Projects
 
