@@ -49,12 +49,6 @@ Computer Science Engineering student at Chandigarh University (AI/ML specializat
 - Finalist, ComSoc HackX 2025
 - LeetCode: 270 problems solved
 
-## 📊 GitHub Stats
-
-![Aryan's GitHub stats](https://github-readme-stats.vercel.app/api?username=thecannycodes&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=thecannycodes&layout=compact&theme=tokyonight&hide_border=true)
-
 ## 📫 Connect
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/thecannycodes)
